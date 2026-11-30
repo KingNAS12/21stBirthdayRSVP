@@ -10,3 +10,4 @@ Nate Soderstrom|yes|||2026-11-29T21:07:17.484Z|
 Mary and Juan|yes|||2026-11-29T21:41:22.457Z|
 Allwin|maybe|||2026-11-29T23:47:18.783Z|
 Akmal Jeelani|yes|||2026-11-30T00:07:48.426Z|
+Frog King|yes|49bfa511cd087790|73c81d0bbcbdfeed93f436a20d988eed9e9f5bc7c2d2a4b8b387a94be125323a|2026-11-30T01:12:16.527Z|
