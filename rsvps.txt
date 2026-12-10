@@ -17,3 +17,4 @@ Connor|maybe|7bef6b4040cee639|d7a6554a1b895447551ee930f06f84994b6f2f1846ce9b5628
 Amelia|yes|||2026-12-04T05:33:33.688Z|
 Arun and Anu|yes|||2026-12-05T16:12:10.476Z|
 Patrick Colucci|yes|||2026-12-05T20:17:43.001Z|
+Akshay Naik|yes|||2026-12-10T01:20:23.953Z|
